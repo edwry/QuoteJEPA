@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotejepa"
+version = "0.1.0"
+description = "LeJEPA self-supervised pretraining on 1-second top-of-book quote bars"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Edward Ryan" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyarrow>=14",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+wandb = ["wandb"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["quotejepa"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,17 @@
+# Data and training artifacts (large; the market data is licensed)
+/quotes
+/cache
+/runs
+/wandb
+*.pt
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+._*
